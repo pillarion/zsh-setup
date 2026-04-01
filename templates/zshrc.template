@@ -63,8 +63,6 @@ export FZF_DEFAULT_OPTS="
   --height 40%
   --layout reverse
   --border
-  --preview 'bat --color=always --style=numbers --line-range=:500 {}'
-  --preview-window right:60%:wrap
   --bind 'ctrl-/:toggle-preview'
 "
 
@@ -92,8 +90,6 @@ else
 fi
 
 export FZF_CTRL_R_OPTS="
-  --preview 'echo {}'
-  --preview-window down:3:wrap
   --bind 'ctrl-y:execute-silent(echo -n {2..} | $_CLIP_CMD)+abort'
   --header 'CTRL-Y: copy | ENTER: execute'
 "
